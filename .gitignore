@@ -1,0 +1,72 @@
+# ──────────────────────────────
+# Python / Virtual Environment
+# ──────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtualenvs
+venv/
+env/
+*.env
+*.venv
+
+# ──────────────────────────────
+# Django-specific
+# ──────────────────────────────
+# Database
+db.sqlite3
+*.db
+
+# Migrations (keep __init__.py!)
+*/migrations/*.py[cod]
+*/migrations/__pycache__/
+
+# Media & static files (user uploads)
+media/
+staticfiles/
+
+# Django secret key and settings
+*.key
+*.pem
+
+# ──────────────────────────────
+# IDE / Editor files
+# ──────────────────────────────
+# VS Code
+.vscode/
+.history/
+
+# PyCharm
+.idea/
+
+# Others
+*.swp
+*.swo
+*.bak
+
+# ──────────────────────────────
+# Logs and temp files
+# ──────────────────────────────
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.cache
+
+# ──────────────────────────────
+# OS-generated files
+# ──────────────────────────────
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
